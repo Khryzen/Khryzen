@@ -65,7 +65,7 @@ I'm interested in turning real-world problems into practical software solutions.
 
 <p align="center">
   <img
-    src="./profile-3d-contrib/profile-night-view-animate.svg"
+    src="./profile-3d-contrib/profile-night-view.svg"
     alt="3D city skyline generated from my GitHub contributions"
     width="100%"
   />
