@@ -1,25 +1,59 @@
-# 💫 About Me:
-👋 Hello! I'm Khryzen from Puerto Galera<br>
-I'm a Full Stack Developer passionate about building robust and scalable applications from backend to frontend. 
-My stack centers around Golang for backend services and HTML, CSS, JavaScript, and TypeScript for frontend development.<br>
-<br>🔧 Tech Stack & Tools<br>
-- Backend: Go (Golang), Node.js, Django, Flask<br>
-- Frontend: HTML, CSS, JS/TS, React, Vue<br>
-- Mobile: Flutter, Kotlin, Java, C#, Dart<br>
-- Databases: MySQL (preferred), PostgreSQL<br>
-- DevOps: Docker, Kubernetes, GitHub Actions, AWS<br>
-- Deployment: GitHub Pages, Netlify, Docker, K8s, AWS<br>
-- Machine Learning: TensorFlow, PyTorch (Computer Vision focused)<br>
-- Other Languages: C, C++, C#<br>
-<br>💡 What I Do<br>
-- Build modern web apps with Go backends and dynamic JS frontends<br>
-- Deploy scalable apps across cloud or containerized environments<br>
-- Develop mobile apps with Flutter, Java, or Kotlin<br>
-- Create intelligent computer vision models using PyTorch and TensorFlow<br>
-- Maintain clean, modular codebases using Git and GitHub<br><br>
-🚀 Always Learning<br>
-- I’m continuously exploring how to bridge software with AI, education, and real-world solutions.
+# 💫 About Me
 
+👋 Hello! I'm Khryzen, a Software Engineer from Puerto Galera, Philippines.
+
+I'm a **Backend-Focused Full Stack Software Engineer** passionate about designing, building, and deploying reliable, scalable, and practical software solutions.
+
+My primary specialization is **Go (Golang) backend development**, with experience building APIs, business applications, database-driven systems, and backend services. Beyond application development, I work with cloud infrastructure, container orchestration, frontend and mobile technologies, and system integrations.
+
+I enjoy working across the entire software development lifecycle — from system architecture and database design to application development, infrastructure configuration, and production deployment.
+
+<br>
+
+🔧 **Tech Stack & Tools**
+
+- **Backend Engineering:** Go (Golang), Node.js, Python, Django, Flask, uAdmin
+- **Frontend Development:** React, TypeScript, JavaScript, Vue.js, HTML, CSS, Tailwind CSS
+- **Mobile Development:** Flutter, Dart, Kotlin, Java, React Native
+- **Databases & Caching:** MySQL, PostgreSQL, MongoDB, Redis, SQLite
+- **Cloud & DevOps:** AWS, Docker, Kubernetes, GitHub Actions, Linux
+- **Infrastructure & Networking:** NGINX, Apache, Load Balancing, Container Orchestration, CI/CD
+- **Real-Time Systems & Integration:** WebSockets, REST APIs, Third-Party Integrations, IoT
+- **AI & Machine Learning:** PyTorch, TensorFlow, OpenCV, Computer Vision
+- **Other Languages:** C, C++, C#
+
+<br>
+
+💡 **What I Do**
+
+- Design and develop backend services, REST APIs, and business applications using Go.
+- Build full-stack applications with modern frontend frameworks and backend architectures.
+- Design relational databases, data models, and efficient data workflows.
+- Deploy and manage containerized applications across cloud and self-hosted environments.
+- Configure cloud infrastructure, networking, load balancers, and CI/CD pipelines.
+- Develop mobile applications and integrate them with backend services.
+- Build real-time applications and hardware-software integrations.
+- Explore practical AI and computer vision solutions.
+
+<br>
+
+🏗️ **Engineering Interests**
+
+- Backend architecture and distributed systems.
+- Cloud-native applications and infrastructure engineering.
+- Enterprise systems and business process automation.
+- Database architecture and optimization.
+- Scalable application deployment and system reliability.
+- IoT and hardware-software integration.
+- AI-driven applications and intelligent automation.
+
+<br>
+
+🚀 **Always Building, Always Learning**
+
+I'm interested in turning real-world problems into practical software solutions. I enjoy exploring technologies, understanding how systems work beneath the surface, and continuously improving the way I design and build software.
+
+**My goal is simple: Build software that works, systems that scale, and solutions that matter.**
 
 ## 🌐 Socials:
 [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@engr_zen0907) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mdeguzman.cpe@gmail.com) 
@@ -30,9 +64,6 @@ My stack centers around Golang for backend services and HTML, CSS, JavaScript, a
 ![](https://github-readme-stats.vercel.app/api?username=Khryzen&theme=dark&hide_border=true&include_all_commits=true&count_private=true)<br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=Khryzen&theme=dark&hide_border=true)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=Khryzen&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Khryzen&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
